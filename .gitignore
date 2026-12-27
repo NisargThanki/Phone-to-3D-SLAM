@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Videos are too large for GitHub
+*.mov
+*.MOV
+*.mp4
+
+# Kept on my laptop only
+Linked-in post/
+*.docx
+*.pdf
+test.py
+
+# Extra test images
+outputs/stage2_matches*.png
